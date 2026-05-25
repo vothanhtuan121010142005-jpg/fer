@@ -1,0 +1,22 @@
+{
+  "name": "fpt_university",
+  "version": "1.0.0",
+  "description": "Demo For Student",
+  "license": "ISC",
+  "author": "Tuan",
+  "type": "commonjs",
+  "main": "index.js",
+
+  "scripts": {
+    "start": "lite-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
